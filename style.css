@@ -1,0 +1,32 @@
+h1 {
+    color: rgb(119, 0, 255);
+    box-shadow: red;
+    text-indent: 150px;
+
+}
+
+.text1 {
+    color: rgb(179, 122, 122);
+    text-decoration: overline;
+}
+
+.text2 {
+    color: #8867ff;
+    text-decoration: line-through;
+}
+
+.text3 {
+    color: rgb(255, 0, 242);
+    text-decoration: underline;
+}
+
+.p1 {
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Playwrite+IE:wght@300&display=swap" rel="stylesheet">.playwrite-ie font-family: "Playwrite IE", cursive;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.p2 {}
+
+</style>
